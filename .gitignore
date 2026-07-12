@@ -1,0 +1,12 @@
+# Root level ignores
+node_modules/
+.env
+.env.local
+.env.*
+dist/
+build/
+uploads/
+.DS_Store
+.vscode/
+.idea/
+*.log
